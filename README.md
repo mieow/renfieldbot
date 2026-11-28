@@ -108,5 +108,5 @@ https://docs.python.org/3/library/tempfile.html
 
 ## Use of github copilot
 
-I've used copilot for tasks such as creating sort functions, improving logging, giving me a head-start on areas I have less expertise in (e.g. node.js), and some code reviews.
+I've used copilot for tasks such as creating sort functions, improving logging, giving me a head-start on areas I have less expertise in (e.g. node.js), and some code reviews. Use has only been with the free version.
 
